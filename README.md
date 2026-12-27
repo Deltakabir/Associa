@@ -1,5 +1,3 @@
-# AssociationDelta
-سایت رسمی دلتا
 <!doctype html>
 <html lang="fa" dir="rtl">
 <head>
